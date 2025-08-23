@@ -3,7 +3,7 @@
 [![Ansible Galaxy](https://img.shields.io/badge/ansible--galaxy-role--name-blue.svg)](https://galaxy.ansible.com/username/role-name)
 [![Build Status](https://travis-ci.org/username/ansible-role-name.svg?branch=master)](https://travis-ci.org/username/ansible-role-name)
 [![License](https://img.shields.io/badge/license-MIT-brightgreen.svg)](LICENSE)
-sa
+
 A comprehensive description of what this Ansible role does, its primary purpose, and the problems it solves. Be specific about the target systems, services, or configurations this role manages.
 
 ## 📋 Requirements
